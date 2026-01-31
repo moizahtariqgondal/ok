@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Be My Valentine?</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="question-section" class="container">
+        <h1 id="main-question">Dear Mr NonChalant, chill guy with mysterious hobbies.
+            Would you like to hangout with me on 14th February (just another day)?</h1>
+        <div class="buttons">
+            <button id="yes-btn" onclick="showCelebration()">Yes</button>
+            <button id="no-btn">No</button>
+        </div>
+    </div>
+
+    <div id="celebration-section" class="container hidden">
+        <img src="us.jpg" alt="Our Photo" class="us-photo">
+        <h1 class="success-message">Bring KFC+Flowers (and babyoil)</h1>
+        <canvas id="confetti-canvas"></canvas>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

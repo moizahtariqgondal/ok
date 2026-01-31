@@ -1,0 +1,71 @@
+/* Using a clean, bold Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@700;900&display=swap');
+
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ffdde1, #ee9ca7); /* Your pink gradient */
+    font-family: 'Inter', sans-serif; /* Clean, modern font */
+    overflow: hidden;
+}
+
+.container {
+    text-align: center;
+    padding: 20px;
+}
+
+.hidden {
+    display: none;
+}
+
+h1 {
+    color: #d63384;
+    font-size: 3rem;
+    font-weight: 900; /* Extra Bold */
+    margin-bottom: 30px;
+    text-transform: uppercase; /* Makes it look impactful */
+    letter-spacing: -1px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+button {
+    background-color: #007bff; /* Blue */
+    color: #ffc0cb; /* Pink text */
+    border: none;
+    padding: 18px 45px;
+    font-size: 1.2rem;
+    font-weight: 700; /* Bold buttons */
+    border-radius: 50px; /* Pill shape */
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    transition: transform 0.1s ease;
+}
+
+/* This ensures the No button starts right next to the Yes button */
+#no-btn {
+    position: relative;
+    transition: all 0.3s ease-out;
+}
+
+.us-photo {
+    width: 320px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    margin-bottom: 20px;
+}
+
+#confetti-canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+}
